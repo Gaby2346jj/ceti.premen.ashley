@@ -1,0 +1,64 @@
+import java.util.Scanner;
+
+public class CalculoNotas {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        double notas[] = new double[8];
+
+        // Entrada das 8 notas
+        System.out.println("Digite as 8 notas anuais:");
+        for (int i = 0; i < 8; i++) {
+            System.out.print("Nota " + (i + 1) + ": ");
+            notas[i] = sc.nextDouble();
+        }
+
+        // Cálculo das médias bimestrais (2 notas por bimestre)
+        double mb1 = (notas[0] + notas[1]) / 2;
+        double mb2 = (notas[2] + notas[3]) / 2;
+        double mb3 = (notas[4] + notas[5]) / 2;
+        double mb4 = (notas[6] + notas[7]) / 2;
+
+        // Cálculo das médias semestrais (4 notas por semestre)
+        double ms1 = (notas[0] + notas[1] + notas[2] + notas[3]) / 4;
+        double ms2 = (notas[4] + notas[5]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
